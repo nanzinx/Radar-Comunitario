@@ -1,0 +1,26 @@
+digraph G {
+  rankdir=TB; dpi=200; nodesep=0.7; ranksep=0.35;
+  node [fontname="Arial", fontsize=12, shape=box, style="rounded,filled", fillcolor="#f2f2f2", color="#333333", width=2.2];
+  edge [fontname="Arial", fontsize=11, color="#333333", arrowsize=0.7];
+  ini [shape=circle, label="", width=0.22, style=filled, fillcolor=black];
+  ab [label="Aberta"];
+  dup [shape=diamond, label="Duplicada ou\nimprópria?", style=filled, fillcolor="#ffffff", width=2, height=0.9];
+  rej [label="Descartada\n(moderação)", width=1.8];
+  conf [label="Confirmada pela\ncomunidade"];
+  enc [label="Encaminhada ao\nórgão público"];
+  and [label="Em andamento"];
+  res [label="Resolvida"];
+  fim [shape=doublecircle, label="", width=0.15, style=filled, fillcolor=black];
+  note [shape=note, style=filled, fillcolor="#ffffff", fontsize=11, width=2.6, label="A cada mudança de status,\nquem registrou e quem\nconfirmou recebem\numa notificação."];
+  ini -> ab [label=" cidadão registra"];
+  ab -> dup;
+  dup -> rej [label=" Sim"];
+  dup -> conf [label=" Não, recebe 3\n confirmações"];
+  conf -> enc [label=" aparece no painel\n da prefeitura"];
+  enc -> and [label=" órgão inicia o serviço"];
+  and -> res [label=" serviço concluído"];
+  res -> fim;
+  rej -> fim;
+  {rank=same; enc; note}
+  enc -> note [style=dashed, arrowhead=none];
+}
