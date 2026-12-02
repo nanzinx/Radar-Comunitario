@@ -65,9 +65,17 @@ A cada mudança de status, quem registrou e quem confirmou a ocorrência recebem
 
 ## 🎨 Protótipo
 
-O protótipo de alta fidelidade foi feito no Figma, com o fluxo: **cadastro (ou continuar sem cadastro) → mapa com ocorrências → nova ocorrência → detalhe e status**.
+Protótipo de alta fidelidade feito no Figma, do primeiro acesso até o acompanhamento da ocorrência.
 
-👉 [Abrir o protótipo no Figma](#) · 📂 [Telas exportadas](docs/05-prototipo)
+<div align="center">
+
+| Início | Mapa | Nova ocorrência | Detalhes | Status |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="docs/05-prototipo/telas/1-inicio.png" width="140"/> | <img src="docs/05-prototipo/telas/2-mapa.png" width="140"/> | <img src="docs/05-prototipo/telas/3-nova-ocorrencia.png" width="140"/> | <img src="docs/05-prototipo/telas/4-detalhes.png" width="140"/> | <img src="docs/05-prototipo/telas/5-status.png" width="140"/> |
+
+[![Abrir no Figma](https://img.shields.io/badge/Abrir%20o%20protótipo%20no%20Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/OUjbr12WG6dW0NhMK8obnr/Zela-A%C3%AD-%E2%80%94-Prot%C3%B3tipo?node-id=0-1)
+
+</div>
 
 ## 🗂 Documentação do projeto
 
