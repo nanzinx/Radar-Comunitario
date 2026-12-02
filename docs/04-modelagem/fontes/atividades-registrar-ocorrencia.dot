@@ -1,0 +1,30 @@
+digraph G {
+  rankdir=TB; dpi=200; nodesep=0.6; ranksep=0.3;
+  node [fontname="Arial", fontsize=12, shape=box, style="rounded,filled", fillcolor="#f2f2f2", color="#333333", width=2.6];
+  edge [fontname="Arial", fontsize=11, color="#333333", arrowsize=0.7];
+  ini [shape=circle, label="", width=0.25, style=filled, fillcolor=black];
+  a1 [label="Abrir o aplicativo e\ntocar em \"Registrar\""];
+  a2 [label="Escolher o tipo do problema\n(buraco, iluminação, lixo...)"];
+  a3 [label="Tirar ou anexar foto"];
+  d1 [shape=diamond, label="GPS ativo?", style=filled, fillcolor="#ffffff", width=1.8, height=0.8];
+  s1 [label="Sistema preenche\na localização", width=2];
+  a4 [label="Cidadão marca o\nlocal no mapa", width=2];
+  a5 [label="Adicionar descrição\n(opcional) e enviar"];
+  d2 [shape=diamond, label="Dados\ncompletos?", style=filled, fillcolor="#ffffff", width=1.8, height=0.9];
+  s2 [label="Sistema avisa o\nque está faltando", width=2];
+  d3 [shape=diamond, label="Já existe registro\nigual por perto?", style=filled, fillcolor="#ffffff", width=2.4, height=1];
+  a9 [label="Sistema sugere confirmar\na ocorrência existente", width=2.4];
+  s3 [label="Salvar com status \"Aberta\"\ne exibir no mapa", width=2.4];
+  fim [shape=doublecircle, label="", width=0.18, style=filled, fillcolor=black];
+  ini -> a1 -> a2 -> a3 -> d1;
+  d1 -> s1 [label=" Sim"]; d1 -> a4 [label=" Não"];
+  s1 -> a5; a4 -> a5;
+  a5 -> d2;
+  d2 -> d3 [label=" Sim"];
+  d2 -> s2 [label=" Não"];
+  s2 -> a2 [label=" corrigir"];
+  d3 -> s3 [label=" Não"]; d3 -> a9 [label=" Sim"];
+  {rank=same; d2; s2}
+  {rank=same; s3; a9}
+  a9 -> fim; s3 -> fim;
+}
